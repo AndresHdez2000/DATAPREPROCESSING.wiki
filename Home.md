@@ -8,7 +8,7 @@ There two requirements before we move on...
 
 Now that you know if you can do it lets begin.
 The first thing you have to do is to get in the google platform "https://cloud.google.com/"
-Once you are in the page you will nedd to click in some spaces in order to get where we want to get, fo begin with it you will have to click in the "menu" and then click on "API and Services", one you are in that page you have to click in the "API Place" section. Then you will have to habilitat the section. Once you have habilitated the section, you will have to proceed to create an API credential, by doing this you will have your API key.
+Once you are on the page you will need to click in some spaces in order to get where we want to get, fo begin with it you will have to click on the "menu" and then click on "API and Services", one you are in that page you have to click on the "API Place" section. Then you will have to facilitate the section. Once you have habilitated the section, you will have to proceed to create an API credential, by doing this you will have your API key.
 
 #### key steps:
     + get in "https://cloud.google.com/" and log in
@@ -24,20 +24,20 @@ Once you are in the page you will nedd to click in some spaces in order to get w
 
 
 ## ONCE YOU HAVE YOUR API KEY
-The api key is going to be critic in the whole tutorial this is because is going to provide us the access to the information that we want to solicitate. 
+The API key is going to be a critic in the whole tutorial this is because is going to provide us the access to the information that we want to solicitate. 
 
-There are going to be some fuctions that will need some inputs that are very easy, and some of them are going to require an specific structure, make sure to read, how you have to put your inputs, otherwise you wont be able to move on and you will get stuck in the same stuff
-LETS START WITH THE FUNCITONS!
-## FUNCITONS
+There are going to be some functions that will need some inputs that are very easy, and some of them are going to require an specific structure, make sure to read, how you have to put your inputs, otherwise you wont be able to move on and you will get stuck in the same stuff
+LET'S START WITH THE FUNCTIONS!
+## FUNCTIONS
 
 #### FIND PLACES NEARBY (FROM A GIVEN POINT IN THE SPACE)
 def search_nearby_places(lat, lon, radius, key):
 '''
     DESCRIPTION: The Funciton is going to search the restaurants that are around the given point
 '''
-    INPUT: The input will be numbers in the first 3 section and a string in the last one
+    INPUT: The input will be numbered in the first 3 sections and a string in the last one
 '''
-    OUTPUT: A dictionary in with several keys, "results" is goign to have the information about the restaurants
+    OUTPUT: A dictionary in with several keys, "results" are going to have the information about the restaurants
 '''    
     ERROR: In the key, or with the internet
    
@@ -52,7 +52,7 @@ def search_nearby_places(lat, lon, radius, key):
 #### FIND THE PLACE (YOU WILL NEED SOME INFO)
 def PlaceIdFinder(key, input, location):
 '''    
-    DESCRIPTION: The Funciton is going to search what is in the place_id by using the Name as reference, and the location
+    DESCRIPTION: The Function is going to search what is in the place_id by using the Name as a reference, and the location
     '''
     INPUT: The input will be the key with the name of the place and finally the location in a tuple
     '''
